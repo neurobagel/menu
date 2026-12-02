@@ -24,8 +24,8 @@
         "ApiURL": "https://nb-api.obicloud.ca/"
     },
     {
-        "NodeName": "Shanoir",
-        "ApiURL": "https://neurobagel.irisa.fr/node"
+        "NodeName": "Shanoir Neurinfo",
+        "ApiURL": "https://neurobagel.irisa.fr/neurinfo"
     },
     {
         "NodeName": "PublicnEUro",
